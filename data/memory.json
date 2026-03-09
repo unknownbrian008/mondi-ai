@@ -1,0 +1,10 @@
+#AI can use to store conversations, scans, and analysis results.
+#This file is JSON-formatted, lightweight, and ready for GitHub (add it to .gitignore if you want to keep it private).
+#It will grow as Mondi interacts with the system, but here’s a safe initial structure.
+
+
+{
+  "conversations": [],
+  "scan_history": [],
+  "scripts_generated": []
+}

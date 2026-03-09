@@ -1,0 +1,35 @@
+#Here’s a complete requirements.txt for the full MondiSec AI Cybersecurity Assistant setup on Kali Linux.
+
+#It includes all packages for:
+# -AI/LLM integration
+# -Vector embeddings and memory
+# -System monitoring and CLI enhancements
+# -Speech (optional, if you want voice commands)
+
+
+# HTTP requests for LLM API
+requests
+
+# Vector embeddings for memory
+chromadb
+sentence-transformers
+numpy
+
+# System monitoring and utilities
+psutil
+rich
+
+# Speech (optional, if you add voice input/output)
+speechrecognition
+pyttsx3
+pyaudio
+
+# Security tool integration helpers
+python-nmap
+
+# CLI improvements (optional)
+colorama
+
+#Install:
+
+pip install -r requirements.txt
