@@ -5,7 +5,6 @@
 **MondiAi** is a local, AI-powered cybersecurity assistant for **Kali Linux**.  
 It acts like a “JARVIS” for security tasks: coordinating tools, analyzing outputs, automating workflows, and storing long-term memory — all offline.
 
----
 
 ## Features
 
@@ -17,41 +16,6 @@ It acts like a “JARVIS” for security tasks: coordinating tools, analyzing ou
 - **Script generation**: Automatically create automation scripts via AI prompts.
 - **Offline operation**: Runs entirely locally with GPU acceleration (optional).
 
----
-
-## Repository Structure
-
-mondi-ai/
-├── main.py
-├── mondi/
-│ ├── brain.py
-│ ├── assistant.py
-│ ├── voice.py
-│ ├── memory.py
-│ ├── llm.py
-│ ├── commands.py
-│ ├── analyzer.py
-│ ├── tool_manager.py
-│ ├── monitoring.py
-│ └── config.py
-├── tools/
-│   ├── nikto_tool.py
-│   ├── nmap_tool.py
-│   ├── security_tools.py
-│   └── system_tools.py
-├── data/
-│ ├── memory.json
-│ └── vector_db/
-├── workflows/
-│ └── basic_network_audit.sh
-├── scripts/
-├── models/
-├── requirements.txt
-├── setup.sh
-└── README.md
-
-
----
 
 ## Installation
 
